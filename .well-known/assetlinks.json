@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.berlogalab.marktfaro",
+        "sha256_cert_fingerprints": ["AE:C9:50:74:D1:02:92:4B:DE:0D:F3:02:20:76:23:88:44:71:69:66:89:AF:C3:5D:54:E0:06:4A:E0:30:B1:A1"]
+      }
+    }]
